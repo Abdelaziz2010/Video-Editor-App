@@ -16,6 +16,8 @@ export const PM_ACTION_VIDEO_LOADED = "VIDEO_LOADED";
 const ALLOWED_ORIGINS = [
 	"http://localhost:4200",
 	"http://localhost:4000",
+	"https://lrnova.ai",
+	"https://staging.lrnova.ai",
 	// "https://your-production-dashboard.com",
 ];
 

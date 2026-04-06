@@ -16,7 +16,7 @@ export default {
 		table: "drizzle_migrations",
 	},
 	dbCredentials: {
-		url: webEnv.DATABASE_URL,
+		url: process.env.DATABASE_URL ?? "",
 	},
 	out: "./migrations",
 	strict: webEnv.NODE_ENV === "production",
