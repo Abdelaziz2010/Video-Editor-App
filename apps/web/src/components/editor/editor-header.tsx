@@ -106,7 +106,7 @@ function ProjectDropdown() {
 
 	return (
 		<>
-			<DropdownMenu>
+			{/* <DropdownMenu>
 				<DropdownMenuTrigger asChild>
 					<Button variant="ghost" size="icon" className="p-1 rounded-sm size-8">
 						<Image
@@ -146,13 +146,15 @@ function ProjectDropdown() {
 						</Link>
 					</DropdownMenuItem>
 				</DropdownMenuContent>
-			</DropdownMenu>
-			<RenameProjectDialog
+			</DropdownMenu> */}
+
+			{/* <RenameProjectDialog
 				isOpen={openDialog === "rename"}
 				onOpenChange={(isOpen) => setOpenDialog(isOpen ? "rename" : null)}
 				onConfirm={(newName) => handleSaveProjectName(newName)}
 				projectName={activeProject?.metadata.name || ""}
-			/>
+			/> */}
+
 			<DeleteProjectDialog
 				isOpen={openDialog === "delete"}
 				onOpenChange={(isOpen) => setOpenDialog(isOpen ? "delete" : null)}
